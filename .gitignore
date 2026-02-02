@@ -1,0 +1,10 @@
+.idea/
+__pycache__/
+assets/
+src/__pycache__/
+src/base_class/__pycache__/
+src/pages/__pycache__/
+tests/__pycache__/
+tests/e2e/__pycache__/
+tests/integration/__pycache__/
+tests/unit/__pycache__/
